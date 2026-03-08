@@ -405,7 +405,7 @@ header {
   margin-top: 2rem;
   gap: 1rem;
 }
-.latest-media{
+.latest-media {
   display: none;
 }
 .latest-news .first-column {
@@ -741,18 +741,18 @@ footer {
   color: #000;
 }
 
-@media (max-width:1100px) {
- * {
+@media (max-width: 1100px) {
+  * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
   }
   .note h1 {
-    font-size: 2.5rem;
+    font-size: 1.5rem;
     line-height: 1.6;
   }
   .note p {
-    font-size: 1.8rem;
+    font-size: 1rem;
     line-height: 1.6;
   }
   .experience {
@@ -778,7 +778,7 @@ footer {
   .welcome-page {
     display: flex;
   }
-  .second-page{
+  .second-page {
     margin-top: 35rem;
   }
   .card-container {
@@ -788,66 +788,66 @@ footer {
     gap: 0;
     width: 100%;
   }
-  .card{
+  .card {
     width: 100%;
-    font-size: 2rem;
+    font-size: 1.2rem;
   }
-  .card.right-card{
+  .card.right-card {
     width: 100%;
   }
-  .card p{
-    font-size: 2rem;
+  .card p {
+    font-size: 1.2rem;
     line-height: 1.6;
   }
-  .about{
+  .about {
     margin-top: 40rem;
   }
-  .about-techno{
-    font-size: 2rem;
+  .about-techno {
+    font-size: 1.2rem;
   }
-  .trusted{
-    font-size: 2rem;
+  .trusted {
+    font-size: 1.2rem;
   }
-  .about-text{
-    font-size: 2rem;
+  .about-text {
+    font-size: 1.2rem;
   }
-  .exp-media{
-    font-size: 2rem;
+  .exp-media {
+    font-size: 1.2rem;
   }
-  .history{
-    font-size: 2rem;
+  .history {
+    font-size: 1.2rem;
   }
-  .exp-media p{
-    font-size: 2rem;
+  .exp-media p {
+    font-size: 1.2rem;
   }
-  .card-inno h3{
-    font-size: 2rem;
+  .card-inno h3 {
+    font-size: 1.2rem;
   }
-  .card-inno p{
-    font-size: 2rem;
+  .card-inno p {
+    font-size: 1.2rem;
   }
-  .card-inno a{
-    font-size: 2rem;
+  .card-inno a {
+    font-size: 1.2rem;
   }
-  .experience{
+  .experience {
     display: none;
   }
-  .exp-media{
+  .exp-media {
     display: block;
   }
-  .innovation{
+  .innovation {
     width: 100%;
   }
-  .card-inno{
+  .card-inno {
     width: 100%;
   }
-  .about-right img{
-width: 100vw;
+  .about-right img {
+    width: 100vw;
   }
-  .strength-section{
+  .strength-section {
     margin-top: 30rem;
   }
-  .leftred-card{
+  .leftred-card {
     width: 100%;
   }
   .mobile-menu {
@@ -883,35 +883,35 @@ width: 100vw;
     display: flex;
     margin-top: 90rem;
   }
-  .why-section p{
-    font-size: 1.5rem;
+  .why-section p {
+    font-size: 1.2rem;
   }
-  .why-section h1{
-    font-size: 2rem;
+  .why-section h1 {
+    font-size: 1.2rem;
   }
-  .leftred-card{
+  .leftred-card {
     padding: 2rem;
     width: 100%;
   }
-  .leftred-card h2{
-    font-size: 2rem;
+  .leftred-card h2 {
+    font-size: 1.2rem;
   }
-  .leftred-card ul li{
-    font-size: 2rem;
+  .leftred-card ul li {
+    font-size: 1.2rem;
   }
   .safety-container {
     display: flex;
     flex-direction: column;
     margin-top: 55%;
   }
-  .solutions p{
-    font-size: 2rem;
+  .solutions p {
+    font-size: 1.2rem;
   }
-  .solutions span{
-    font-size: 2rem;
+  .solutions span {
+    font-size: 1.2rem;
   }
-  .solutions h2{
-    font-size: 2.5rem;
+  .solutions h2 {
+    font-size: 1.5rem;
   }
   .photo-gallery {
     display: flex;
@@ -922,23 +922,23 @@ width: 100vw;
     gap: 0;
     width: 100vw;
   }
-  .photo{
+  .photo {
     width: 100vw;
     margin-right: 2.5rem;
   }
-  .services{
-    font-size: 2rem;
+  .services {
+    font-size: 1.2rem;
   }
-  .flex-container img{
+  .flex-container img {
     width: 100vw;
   }
   .column {
     gap: 0;
   }
-  .background{
-    display:none;
+  .background {
+    display: none;
   }
-  .background.background-media{
+  .background.background-media {
     display: block;
     width: 100%;
   }
@@ -949,8 +949,8 @@ width: 100vw;
   .background.background-media h2 {
     font-size: 3rem;
   }
-  .background.background-media p{
-    font-size: 2rem;
+  .background.background-media p {
+    font-size: 1.2rem;
   }
   .west-container {
     display: flex;
@@ -967,58 +967,55 @@ width: 100vw;
     padding: 0;
     width: 100vw;
   }
-  .image img{
+  .image img {
     width: 100vw;
   }
   .newsletter {
-    margin-top: 65rem;
+    display: flex;
+    margin-top: 15rem;
   }
-  .newsletter-container{
+  .newsletter-container {
     padding: 0.5rem;
   }
-  .subtitle{
-    font-size: 1.5rem;
+  .subtitle {
+    font-size: 1rem;
   }
   .newsletter-container h1 {
-    font-size: 2rem;
+    font-size: 1.2rem;
   }
-  .latest-container{
-    display:none ;
+  .latest-container {
+    display: none;
   }
-  .latest-media.latest-container{
+  .latest-media.latest-container {
     display: block;
   }
   .largest {
-    font-size: 2rem;
+    font-size: 1.2rem;
     font-weight: 200;
     line-height: 1.6;
   }
-  .largest p{
-    font-size: 2rem;
+  .largest p {
+    font-size: 1.2rem;
   }
-  .first-column{
+  .first-column {
     margin-right: 5rem;
   }
   .underline {
-  width: 10rem;
-  height: 5px;
-}
-  .newsletter {
-    display: flex;
-    margin-top: 5rem;
+    width: 10rem;
+    height: 5px;
   }
-  .latest-container.latest-media{
-    width: 90%;
+  .latest-container.latest-media {
+    width: 90vw;
     margin-right: 4rem;
   }
-  .column img{
+  .column img {
     width: 100%;
   }
-  .news-link h3{
-    font-size: 2rem;
+  .news-link h3 {
+    font-size: 1.2rem;
   }
-  .news-link p{
-    font-size: 2rem;
+  .news-link p {
+    font-size: 1.2rem;
   }
   .footer-column {
     display: flex;
@@ -1026,69 +1023,69 @@ width: 100vw;
     height: 140vh;
     gap: 2rem;
   }
-  .footer-column h2{
-    font-size: 2rem;
-    font-weight:bolder;
+  .footer-column h2 {
+    font-size: 1.2rem;
+    font-weight: bolder;
   }
-  .footer-column p{
-    font-size: 2rem;
+  .footer-column p {
+    font-size: 1.2rem;
   }
-  .footer-column ul li{
-  font-size: 2rem;
+  .footer-column ul li {
+    font-size: 1.2rem;
   }
-  .first-column h1{
-    font-size: 2.5rem;
+  .first-column h1 {
+    font-size: 1.5rem;
   }
-  .office-logo img{
+  .office-logo img {
     width: 80%;
   }
- .footer-icons i {
-  font-size: 1rem;
-  color: #ff8800;
-  background: #eee;
-  width: 50%;
-  height: 50%;
-}
-.footer-icons{
-  gap: 0;
-  margin-bottom: 5rem;
-  padding: 0;
-}
-.footer-contact img{
-  width: 80%;
-}
-.footer-contact span{
-  font-size: 2rem;
-}
+  .footer-icons i {
+    font-size: 1rem;
+    color: #ff8800;
+    background: #eee;
+    width: 50%;
+    height: 50%;
+  }
+  .footer-icons {
+    gap: 0;
+    margin-bottom: 5rem;
+    padding: 0;
+  }
+  .footer-contact img {
+    width: 80%;
+  }
+  .footer-contact span {
+    font-size: 1.2rem;
+  }
   .TOL-BOT-3 {
     width: 3%;
     bottom: 0;
-    margin-left:40rem;
-    position:fixed;
+    margin-left: 40rem;
+    position: fixed;
     border-radius: 3rem;
   }
- .footer-container{
-  margin-top: 160rem;
-} 
-footer{
-  width: 100%;
-} 
-.shop-but{
-  font-size:1.5rem;
-  padding: 1rem 1rem;
-}
-.contact-but{
-   font-size:1.5rem;
-  padding: 1rem 1rem;
-}
-.request-but{
-   font-size:1.5rem;
-  padding: 1rem 1rem;
-}
-.discover{
-   font-size:1.5rem;
-  padding: 1rem 1rem;
-}
+  .footer-container {
+    margin-top: 160rem;
+  }
+  footer {
+    width: 100vw;
+  }
+  .shop-but {
+    font-size: 1.2em;
+    padding: 1rem 1rem;
+  }
+  .contact-but {
+    font-size: 1.2rem;
+    padding: 1rem 1rem;
+  }
+  .request-but {
+    font-size: 1.2rem;
+    padding: 1rem 1rem;
+  }
+  .discover {
+    font-size: 1.2rem;
+    padding: 1rem 1rem;
+  }
 }
 
 @media (max-width: 750px) {
@@ -1128,44 +1125,43 @@ footer{
   .welcome-page {
     display: flex;
   }
-  .second-page{
-    margin-top: 35rem;
+  .second-page {
+    margin-top: 42rem;
   }
   .card-container {
     display: flex;
     flex-direction: column;
-    margin-top: 25rem;
     gap: 0;
     width: 100%;
   }
-  .card{
+  .card {
     width: 100%;
   }
-  .card.right-card{
+  .card.right-card {
     width: 100%;
   }
-  .about{
+  .about {
     margin-top: 10rem;
   }
-  .experience{
+  .experience {
     display: none;
   }
-  .exp-media{
+  .exp-media {
     display: block;
   }
-  .innovation{
+  .innovation {
     width: 100%;
   }
-  .card-inno{
+  .card-inno {
     width: 100%;
   }
-  .about-right img{
-width: 100%;
+  .about-right img {
+    width: 100%;
   }
-  .strength-section{
+  .strength-section {
     margin-top: 30rem;
   }
-  .leftred-card{
+  .leftred-card {
     width: 100%;
   }
   .mobile-menu {
@@ -1199,7 +1195,7 @@ width: 100%;
   }
   .why-section {
     display: flex;
-    margin-top: 70rem;
+    margin-top: 75rem;
   }
   .safety-container {
     display: flex;
@@ -1217,10 +1213,10 @@ width: 100%;
   .column {
     gap: 0;
   }
-  .background{
-    display:none;
+  .background {
+    display: none;
   }
-  .background.background-media{
+  .background.background-media {
     display: block;
     width: 100%;
   }
@@ -1247,18 +1243,19 @@ width: 100%;
     width: 100vw;
   }
   .newsletter {
-    margin-top: 65rem;
+    display: flex;
+    margin-top: 15rem;
   }
-  .newsletter-container{
-    padding: 1.5rem;
+  .newsletter-container {
+    padding: 0.5rem;
   }
   .newsletter-container h1 {
-    font-size: 2rem;
+    font-size: 1.5rem;
   }
-  .latest-container{
-    display:none ;
+  .latest-container {
+    display: none;
   }
-  .latest-media.latest-container{
+  .latest-media.latest-container {
     display: block;
   }
   .largest {
@@ -1266,48 +1263,48 @@ width: 100%;
     font-weight: 200;
     line-height: 1.6;
   }
-  .first-column{
+  .first-column {
     margin-right: 5rem;
   }
-  .newsletter {
-    display: flex;
-    margin-top: 5rem;
-  }
-  .latest-container.latest-media{
-    width: 90%;
+  .latest-container.latest-media {
+    width: 80%;
     margin-right: 4rem;
   }
-  .column img{
-    width: 90%;
+  .column img {
+    width: 80%;
   }
   .footer-column {
     display: flex;
     flex-direction: column;
-    height: 160vh;
+    height: 185vh;
     gap: 2rem;
   }
- .footer-icons i {
-  font-size: 0.9rem;
-  color: #ff8800;
-  background: #eee;
-  width: 50%;
-  height: 50%;
-}
-.footer-icons{
-  gap: 0;
-  margin-bottom: 5rem;
-  padding: 0;
-}
+  .footer-icons i {
+    font-size: 0.9rem;
+    color: #ff8800;
+    background: #eee;
+    width: 50%;
+    height: 50%;
+  }
+  .footer-icons {
+    gap: 0;
+    margin-bottom: 5rem;
+    padding: 0;
+  }
   .TOL-BOT-3 {
-    width: 3%;
+    width: 5%;
     bottom: 0;
-    margin-left:18rem;
-    position:fixed;
+    margin-left: 23rem;
+    position: fixed;
     border-radius: 3rem;
   }
- .footer-container{
-  margin-top: 100rem;
-} 
+  .footer-container {
+    margin-top: 110rem;
+  }
+  .underline {
+    width: 7rem;
+    height: 3px;
+}
 }
 @media (max-width: 450px) {
   * {
@@ -1315,44 +1312,129 @@ width: 100%;
     padding: 0;
     box-sizing: border-box;
   }
-  body{
+  body {
     width: 100vw;
     overflow-x: hidden;
   }
   .card {
     width: 100%;
+    height: 50vh;
   }
+.card h2{
+  font-size: 1rem;
+}
+.card p{
+  font-size: 1rem;
+}
+.card a{
+  font-size: 1rem;
+}
+.card ul li{
+  font-size: 1rem;
+}
+.right-card{
+  margin-top: 10rem;
+}
   .second-page {
     margin-top: 35rem;
   }
   .about-container {
-    margin-top: 59rem;
+    margin-top: 47rem;
+  }
+  .about-exp p{
+    font-size: 0.9rem;
+  }
+  .trusted{
+    font-size: 1rem;
+  }
+  .exp-number{
+    font-size: 1rem;
+  }
+   .about-text {
+    font-size: 0.9rem;
+  }
+  .exp-media {
+    font-size: 1rem;
+  }
+  .history {
+    font-size: 0.9rem;
+  }
+  .exp-media p {
+    font-size: 0.9rem;
+  }
+  .card-inno h3 {
+    font-size: 1rem;
+  }
+  .card-inno p {
+    font-size: 0.9rem;
+  }
+  .card-inno a {
+    font-size: 1rem;
   }
   .innovation {
     width: 100%;
   }
   .why-section {
-    margin-top: 90rem;
+    margin-top: 70rem;
   }
-  .safety-container {
-    margin-top: 35rem;
+  .subtitle{
+    font-size: 1rem;
+  }
+  .title{
+    font-size: 1rem;
+  }
+  .description{
+    font-size: 0.9rem;
+  }
+  .leftred-card {
+    padding: 1rem;
     width: 100%;
   }
-  .solutions h2{
-    font-size: 1.5rem;
+  .leftred-card h2 {
+    font-size: 1rem;
+  }
+  .leftred-card ul li {
+    font-size: 0.9rem;
+  }
+  .leftred-card i{
+    font-size: 0.9rem;
+  }
+  .card-red{
+    height: fit-content;
+  }
+  .card-gray span{
+    font-size: 0.9rem;
+  }
+  .flex-container{
+    margin-top: 15rem;
+  }
+  .solutions p {
+    font-size: 0.9rem;
+  }
+  .solutions span {
+    font-size: 0.9rem;
+  }
+  .solutions h2 {
+    font-size: 1rem;
   }
   .photo-gallery {
     margin-top: 23rem;
   }
   .background.background-media {
-    gap: 1rem;
+    gap: 0.9rem;
   }
   .background.background-media h2 {
-    font-size: 1.5rem;
+    font-size: 1rem;
   }
   .west-section {
     margin: 1rem;
     width: 50%;
+  }
+  .largest{
+    font-size: 0.7rem;
+  }
+  .largest p{
+    font-size: 0.9rem;
   }
   .image img {
     width: 100vw;
@@ -1364,64 +1446,102 @@ width: 100%;
     display: block;
   }
   .newsletter {
-    margin-top: 10rem;
+    margin-top: 5rem;
   }
-  .newsletter-container{
+  .newsletter-container {
     padding: 1.5rem;
   }
   .newsletter-container h1 {
     font-size: 1.5rem;
   }
-  .latest-container{
-    display:none ;
+  .latest-container {
+    display: none;
   }
-  .latest-media.latest-container{
+  .latest-media.latest-container {
     display: block;
   }
+  .background.background-media p{
+    font-size: 0.9rem;
+  }
   .footer-icons i {
-  font-size: 0.9rem;
-  color: #ff8800;
-  background: #eee;
-  width: 50%;
-  height: 50%;
-}
-.footer-icons{
-  gap: 0;
-  margin-bottom: 5rem;
-  padding: 0;
-}
-footer{
-  margin-top: 30rem;
-}
-.latest-news{
-  margin-bottom: 30rem;
-}
-.first-column{
-  margin-right: 10rem;
-}
-.first-column h1{
-  font-size: 1.5rem;
-}
-.footer-container{
-  margin-top: 80rem;
-}
-.footer-column{
-  height:200vh;
-  width: 85vw;
-  margin: 1.5rem;
-}
-.footer-column p{
-  font-size: 0.9rem;
-}
-.info{
-  width: 100%;
-}
-.TOL-BOT-3 {
-    width: 3%;
+    font-size: 0.9rem;
+    color: #ff8800;
+    background: #eee;
+    width: 50%;
+    height: 50%;
+    
+  }
+  .footer-icons {
+    gap: 0;
+    margin-left: 5rem;
+    padding: 0;
+  }
+  footer {
+    margin-top: 80rem;
+  }
+  .footer-container {
+    margin-top: 80rem;
+    width: 80%;
+    gap: 0;
+  }
+  .footer-column {
+    height: 150vh;
+    width: 85vw;
+    margin: 1rem;
+  }
+  .footer-column h2 {
+    font-size: 0.9rem;
+    font-weight: bolder;
+  }
+  .footer-column p {
+    font-size: 0.9rem;
+  }
+  .footer-column ul li {
+    font-size: 0.9rem;
+  }
+  .first-column h1 {
+    font-size: 1rem;
+  }
+  .office-logo img {
+    width: 40%;
+  }
+   .news-link h3 {
+    font-size: 0.9rem;
+  }
+  .news-link p {
+    font-size: 0.9rem;
+  }
+   .footer-contact img {
+    width: 40%;
+  }
+  .footer-contact span {
+    font-size: 0.9rem;
+  }
+  .info {
+    width: 100%;
+  }
+  .TOL-BOT-3 {
+    width: 10%;
     bottom: 0;
-    margin-left:18rem;
-    position:fixed;
+    margin-left: 16rem;
+    position: fixed;
     border-radius: 3rem;
     z-index: 2;
+  }
+   .shop-but {
+    font-size: 0.9em;
+    padding: 0.6rem 0.6rem;
+  }
+  .contact-but {
+    font-size: 0.9rem;
+    padding: 0.6rem 0.6rem;
+  }
+  .request-but {
+    font-size: 0.9rem;
+    padding: 0.6rem 0.6rem;
+  }
+  .discover {
+    font-size: 0.9rem;
+    padding: 0.6rem 0.6rem;
   }
 }
