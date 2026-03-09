@@ -1324,19 +1324,23 @@ footer {
   font-size: 1rem;
 }
 .card p{
-  font-size: 1rem;
+  font-size: 0.9rem;
 }
 .card a{
-  font-size: 1rem;
+  font-size: 0.9rem;
 }
 .card ul li{
-  font-size: 1rem;
+  font-size: 0.9rem;
 }
 .right-card{
-  margin-top: 10rem;
+  margin-top: 11rem;
+  line-height: 0;
 }
   .second-page {
     margin-top: 35rem;
+  }
+  .about{
+    padding: 0.5rem;
   }
   .about-container {
     margin-top: 47rem;
@@ -1369,13 +1373,13 @@ footer {
     font-size: 0.9rem;
   }
   .card-inno a {
-    font-size: 1rem;
+    font-size: 0.9rem;
   }
   .innovation {
     width: 100%;
   }
   .why-section {
-    margin-top: 70rem;
+    margin-top: 67rem;
   }
   .subtitle{
     font-size: 1rem;
@@ -1385,6 +1389,9 @@ footer {
   }
   .description{
     font-size: 0.9rem;
+  }
+  .strength-section{
+    padding: 0;
   }
   .leftred-card {
     padding: 1rem;
@@ -1425,6 +1432,9 @@ footer {
   }
   .background.background-media h2 {
     font-size: 1rem;
+  }
+  .services{
+    padding: 1rem;
   }
   .west-section {
     margin: 1rem;
@@ -1521,11 +1531,11 @@ footer {
     width: 100%;
   }
   .TOL-BOT-3 {
-    width: 10%;
+    width: 5%;
     bottom: 0;
     margin-left: 16rem;
     position: fixed;
-    border-radius: 3rem;
+    border-radius: 4rem;
     z-index: 2;
   }
    .shop-but {
